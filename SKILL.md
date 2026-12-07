@@ -1,4 +1,4 @@
-# Pre-Meeting Notes Skill: v1 (draft for review)
+# Pre-Meeting Notes Skill v1
 
 Shared contract: SWARM.md (Planner / Doer / Checker, loop max 3, full-gate re-run, no-regression, named terminal states CONVERGED / CAPPED / STALLED / NO-PROGRESS / REGRESSED / ESCALATED).
 
@@ -174,8 +174,7 @@ Checker additions (run in Step 6, before the loop exits):
 
 ## Open items
 
-- Trial: run the skill once on a real meeting David is preparing, and see whether the mandate, strategy and question checks change the note before it goes to GitHub.
-- Repo: confirm the GitHub destination before pushing. The other prompt-library skills each live in their own repository; this skill has no repository yet.
+- Trial: run the skill once on a real meeting David is preparing, and see whether the mandate, strategy and question checks change the note.
 
 ## Attribution
 

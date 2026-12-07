@@ -1,4 +1,4 @@
-# Pre-Meeting Notes Skill: v1 (draft for review)
+# Pre-Meeting Notes Skill v1
 
 A Claude prompt skill that prepares, reviews and sharpens investment attraction pre-meeting notes (PMNs), company engagement briefs, technical meeting preparation, partnership facilitation notes and executive talking points. It covers introductory or follow-up meetings with companies, investors, intermediaries, research institutions and government partners, including deep tech and embodied AI engagements. It supports authorised internal research and portable user-provided/public research modes, and it produces evidence-led, concise, decision-oriented notes with strict confidentiality and audience controls.
 
@@ -14,7 +14,7 @@ A Claude prompt skill that prepares, reviews and sharpens investment attraction 
 
 ## Honest limit
 
-The skill is authored from David's own EDB practice, supplied 7 December 2026. It has not yet been trialled on a real meeting, so whether the mandate, strategy and question checks change a real note is still untested. It also has no GitHub repository yet; the destination needs confirming before anything is pushed.
+The skill is authored from David's own EDB practice, supplied 7 December 2026. It has not yet been trialled on a real meeting, so whether the mandate, strategy and question checks change a real note is still untested.
 
 ## Files
 
@@ -22,4 +22,4 @@ The skill is authored from David's own EDB practice, supplied 7 December 2026. I
 
 ## Status
 
-Draft, 7 December 2026, for David's review. Nothing has been pushed to GitHub. Suggested next step: David reviews the draft, then decides whether to trial the skill on a real meeting he is preparing, or push this draft as v1 with the open items stated.
+v1, pushed to GitHub on 7 December 2026: https://github.com/dbxwong/Pre-Meeting-Notes-Skill. Suggested next step: trial the skill on a real meeting David is preparing.
